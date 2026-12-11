@@ -1,5 +1,7 @@
 # Cotizz — télécharger l'application
 
+Site de téléchargement : https://akkoumassoun-web.github.io/cotizz-telechargement/
+
 Cotizz sert à suivre les cotisations de la famille. Les listes ne sont
 visibles qu'après invitation de la personne qui gère Cotizz.
 
@@ -19,4 +21,4 @@ Si l'installation échoue sur un téléphone ancien, prenez plutôt
 Pour une nouvelle version, téléchargez de nouveau le fichier et installez-le
 par-dessus : vos données sont conservées.
 
-Version actuelle : 2.0.0
+Version actuelle : 2.1.0
