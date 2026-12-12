@@ -21,4 +21,4 @@ Si l'installation échoue sur un téléphone ancien, prenez plutôt
 Pour une nouvelle version, téléchargez de nouveau le fichier et installez-le
 par-dessus : vos données sont conservées.
 
-Version actuelle : 2.2.0
+Version actuelle : 2.3.0
